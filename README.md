@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI UI Generator
 
 An AI-powered tool that turns your plain English descriptions into working React UIs. The cool part? It only uses a fixed set of 8 components, so you get consistent, predictable results every time.
@@ -652,4 +652,4 @@ For questions or feedback, please contact: jayant@get-ryze.ai
 **Built with ❤️ for the Ryze AI Full-Stack Assignment**
 =======
 # Ryzen-Ai
->>>>>>> e2f5a43476e697787135a7c53b06f9c5e60a2b3c
+
